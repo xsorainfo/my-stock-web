@@ -32,7 +32,7 @@ function numeric(text) {
   return match ? Number(match[0]) : null;
 }
 
-function buildRows(rows) {
+function parseMarkdownRows(text) {\n  const rows = [];\n  for (const line of String(text || "").split(/\\r?\\n/)) {\n    if (!line.includes("|")) continue;\n    const cells = line.split("|").map(clean).filter(Boolean);\n    if (cells.length >= 2 && cells.some(cell => /海外|個人|投資信託|信託銀行|証券自己/.test(cell))) rows.push(cells);\n  }\n  return rows;\n}\n\nfunction buildRows(rows) {
   const labels = ["海外投資家", "個人", "投資信託", "事業法人", "信託銀行", "証券自己", "信用取引"];
   return labels.map(label => {
     const row = findRow(rows, [label]);
