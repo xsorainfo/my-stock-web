@@ -34,7 +34,7 @@ function buildRows(rows) {
   if (!dataRows.length) return [];
   const pick = (label, index) => ({ label, values: dataRows.map(row => numeric(row[index])).filter(v => v !== null), raw: dataRows[0].join(" | ") });
   // 目标表列：日期、日经225、周变化、海外、证券自营、个人合计、个人现金、个人信用……
-  return [pick("海外投資家", 3), pick("個人", 6), pick("証券自己", 4)].filter(row => row.values.length);
+  return [pick("海外投資家", 3), pick("個人", 7), pick("証券自己", 4)].filter(row => row.values.length);
 }
 export default async function handler(req, res) {
   if (req.method !== "GET") return res.status(405).json({ error: "Method Not Allowed" });
