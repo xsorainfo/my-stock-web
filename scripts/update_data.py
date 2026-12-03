@@ -734,16 +734,26 @@ def fetch_all_data():
             # 获取历史数据
             if market_type == "A股":
                 h_df = manager.get_a_stock_history(symbol)
-                if h_df is None or h_df.empty:
-                    print(f"⚠️ {item['name']} 历史数据为空")
-                    continue
-                closes = h_df['Close'].tail(2).tolist()
-                if len(closes) < 2:
-                    continue
-                current_price = closes[1]
-                prev_close = closes[0]
-                high_1w = h_df['High'].tail(5).max()
-                high_1m = h_df['High'].max()
+                if h_df is not None and not h_df.empty:
+                    h_df = h_df.replace([float("inf"), float("-inf")], float("nan")).dropna(subset=["Close"])
+                if h_df is None or h_df.empty or len(h_df) < 2:
+                    # Yahoo 历史接口不可用时，至少保留新浪/腾讯实时价，避免整只 A 股变成 NaN
+                    realtime = manager.safe_float(info.get("regularMarketPrice"))
+                    previous = manager.safe_float(info.get("prev_close"))
+                    if realtime is None or not math.isfinite(realtime):
+                        print(f"⚠️ {item['name']} 无有效 A 股价格")
+                        continue
+                    current_price = realtime
+                    prev_close = previous if previous and math.isfinite(previous) else realtime
+                    h_df = None
+                    high_1w = current_price
+                    high_1m = current_price
+                else:
+                    closes = h_df["Close"].tail(2).tolist()
+                    current_price = float(closes[-1])
+                    prev_close = float(closes[-2])
+                    high_1w = h_df["High"].dropna().tail(5).max()
+                    high_1m = h_df["High"].dropna().max()
                 
                 # 年初以来变化率（A股：使用全年数据）
                 ytd_change = manager.get_a_stock_ytd_change(symbol, current_price)
