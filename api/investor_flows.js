@@ -13,7 +13,16 @@ function parseTables(html) {
   }
   return rows;
 }
-function parseMarkdownRows(text) {\n  const rows = [];\n  for (const line of String(text || "").split(/\r?\n/)) {\n    if (!line.includes("|")) continue;\n    const cells = line.split("|").map(clean).filter(Boolean);\n    if (cells.length >= 2 && cells.some(cell => /海外|個人|投資信託|信託銀行|証券自己/.test(cell))) rows.push(cells);\n  }\n  return rows;\n}\nfunction findRow(rows, label) {
+function parseMarkdownRows(text) {
+  const rows = [];
+  for (const line of String(text || "").split(/\r?\n/)) {
+    if (!line.includes("|")) continue;
+    const cells = line.split("|").map(clean).filter(Boolean);
+    if (cells.length >= 2 && cells.some(cell => /海外|個人|投資信託|信託銀行|証券自己/.test(cell))) rows.push(cells);
+  }
+  return rows;
+}
+function findRow(rows, label) {
   return rows.find(cells => cells.join(" ").includes(label));
 }
 function numeric(text) {
