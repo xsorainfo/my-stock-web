@@ -15,7 +15,8 @@ function parseTables(html) {
 }
 function parseMarkdownRows(text) {
   const rows = [];
-  for (const line of String(text || "").split(/\r?\n/)) {
+  for (const line of String(text || "").split(/\r?
+/)) {
     if (!line.includes("|")) continue;
     const cells = line.split("|").map(clean).filter(Boolean);
     if (cells.length >= 2 && cells.some(cell => /海外|個人|投資信託|信託銀行|証券自己/.test(cell))) rows.push(cells);
@@ -42,7 +43,8 @@ export default async function handler(req, res) {
   try {
     const response = await fetch(SOURCE_URL, { headers: { "User-Agent": "Mozilla/5.0 (compatible; xsora-stock/1.0)" } });
     if (!response.ok) throw new Error("source HTTP " + response.status);
-    let rawRows = parseTables(await response.text());\n    let rows = buildRows(rawRows);
+    let rawRows = parseTables(await response.text());
+    let rows = buildRows(rawRows);
     if (!rows.length) {
       const proxy = await fetch("https://r.jina.ai/http://nikkei225jp.com/data/shutai.php", { headers: { "User-Agent": "xsora-stock/1.0" } });
       if (proxy.ok) { rawRows = parseMarkdownRows(await proxy.text()); rows = buildRows(rawRows); }
