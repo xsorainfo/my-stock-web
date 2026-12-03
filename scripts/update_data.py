@@ -3,6 +3,7 @@
 import sys
 import os
 import json
+import math
 import yfinance as yf
 import time
 import random
