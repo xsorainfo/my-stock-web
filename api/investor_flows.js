@@ -42,14 +42,14 @@ export default async function handler(req, res) {
   try {
     const response = await fetch(SOURCE_URL, { headers: { "User-Agent": "Mozilla/5.0 (compatible; xsora-stock/1.0)" } });
     if (!response.ok) throw new Error("source HTTP " + response.status);
-    let rows = buildRows(parseTables(await response.text()));
+    let rawRows = parseTables(await response.text());\n    let rows = buildRows(rawRows);
     if (!rows.length) {
       const proxy = await fetch("https://r.jina.ai/http://nikkei225jp.com/data/shutai.php", { headers: { "User-Agent": "xsora-stock/1.0" } });
-      if (proxy.ok) rows = buildRows(parseMarkdownRows(await proxy.text()));
+      if (proxy.ok) { rawRows = parseMarkdownRows(await proxy.text()); rows = buildRows(rawRows); }
     }
     if (!rows.length) throw new Error("未找到投资主体别表格");
     res.setHeader("Cache-Control", "s-maxage=900, stale-while-revalidate=3600");
-    return res.status(200).json({ source: SOURCE_URL, fetched_at: new Date().toISOString(), rows, note: "数据来自 nikkei225jp.com 页面抓取；净买入为正，净卖出为负。" });
+    return res.status(200).json({ source: SOURCE_URL, fetched_at: new Date().toISOString(), rows, raw_rows: rawRows, note: "数据来自 nikkei225jp.com 页面抓取；净买入为正，净卖出为负。" });
   } catch (error) {
     return res.status(502).json({ error: "投资主体别数据暂不可用", detail: error.message, source: SOURCE_URL });
   }
