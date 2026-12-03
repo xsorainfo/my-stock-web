@@ -18,7 +18,7 @@ function parseMarkdownRows(text) {
   for (const line of String(text || "").split(/\r?\n/)) {
     if (!line.includes("|")) continue;
     const cells = line.split("|").map(clean).filter(Boolean);
-    if (cells.length >= 5 && cells.some(cell => /^20\\d{2}\\//.test(cell) || /^20\\d{2}-/.test(cell))) rows.push(cells);
+    if (cells.length >= 5 && cells.some(cell => /^20\d{2}\\//.test(cell) || /^20\d{2}-/.test(cell))) rows.push(cells);
   }
   return rows;
 }
