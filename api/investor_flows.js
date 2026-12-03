@@ -18,7 +18,7 @@ function parseMarkdownRows(text) {
   for (const line of String(text || "").split(/\r?\n/)) {
     if (!line.includes("|")) continue;
     const cells = line.split("|").map(clean).filter(Boolean);
-    if (cells.length >= 2 && cells.some(cell => /海外|個人|投資信託|信託銀行|証券自己/.test(cell))) rows.push(cells);
+    if (cells.length >= 5 && cells.some(cell => /^20\\d{2}\\//.test(cell) || /^20\\d{2}-/.test(cell))) rows.push(cells);
   }
   return rows;
 }
@@ -30,12 +30,11 @@ function numeric(text) {
   return match ? Number(match[0]) : null;
 }
 function buildRows(rows) {
-  const labels = [["海外投資家", "海外投資家"], ["個人", "個人"], ["投資信託", "投資信託"], ["事業法人", "事業法人"], ["信託銀行", "信託銀行"], ["証券自己", "証券自己"]];
-  return labels.map(([label, key]) => {
-    const row = findRow(rows, key);
-    if (!row) return null;
-    return { label, values: row.slice(1).map(numeric).filter(v => v !== null), raw: row.join(" ") };
-  }).filter(Boolean);
+  const dataRows = rows.filter(row => row.length >= 5);
+  if (!dataRows.length) return [];
+  const pick = (label, index) => ({ label, values: dataRows.map(row => numeric(row[index])).filter(v => v !== null), raw: dataRows[0].join(" | ") });
+  // 目标表列：日期、日经225、周变化、海外、证券自营、个人合计、个人现金、个人信用……
+  return [pick("海外投資家", 3), pick("個人", 6), pick("証券自己", 4)].filter(row => row.values.length);
 }
 export default async function handler(req, res) {
   if (req.method !== "GET") return res.status(405).json({ error: "Method Not Allowed" });
