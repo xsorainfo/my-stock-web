@@ -4,7 +4,8 @@ import sys
 import os
 import json
 import math
-import yfinance as yf\nimport pandas as pd
+import yfinance as yf
+import pandas as pd
 import time
 import random
 import requests
