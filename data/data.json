@@ -1,22 +1,13 @@
 {
   "macro": [
     {
-      "name": "白银",
-      "price": "43.32",
-      "change": "+0.58 (+1.35%)",
+      "name": "美元/日元",
+      "price": "162.14",
+      "change": "+0.65 (+0.40%)",
       "isUp": true,
-      "type": "commodity",
-      "badge_label": "商品",
-      "badge_class": "commodity"
-    },
-    {
-      "name": "标普 500 期货",
-      "price": "7196.25",
-      "change": "-18.81 (-0.26%)",
-      "isUp": false,
-      "type": "futures",
-      "badge_label": "期货",
-      "badge_class": "futures"
+      "type": "forex",
+      "badge_label": "FX",
+      "badge_class": "forex"
     },
     {
       "name": "纳斯达克综合",
@@ -37,9 +28,9 @@
       "badge_class": "commodity"
     },
     {
-      "name": "铜",
-      "price": "5.41",
-      "change": "+0.03 (+0.53%)",
+      "name": "白银",
+      "price": "43.32",
+      "change": "+0.58 (+1.35%)",
       "isUp": true,
       "type": "commodity",
       "badge_label": "商品",
@@ -55,6 +46,15 @@
       "badge_class": "index"
     },
     {
+      "name": "铜",
+      "price": "5.41",
+      "change": "+0.03 (+0.53%)",
+      "isUp": true,
+      "type": "commodity",
+      "badge_label": "商品",
+      "badge_class": "commodity"
+    },
+    {
       "name": "WTI 原油",
       "price": "81.51",
       "change": "+0.26 (+0.32%)",
@@ -64,22 +64,13 @@
       "badge_class": "futures"
     },
     {
-      "name": "美元/日元",
-      "price": "162.14",
-      "change": "+0.65 (+0.40%)",
-      "isUp": true,
-      "type": "forex",
-      "badge_label": "FX",
-      "badge_class": "forex"
-    },
-    {
-      "name": "恒生指数",
-      "price": "21872.67",
-      "change": "-133.97 (-0.61%)",
+      "name": "标普 500 期货",
+      "price": "7196.25",
+      "change": "-18.81 (-0.26%)",
       "isUp": false,
-      "type": "index",
-      "badge_label": "",
-      "badge_class": "index"
+      "type": "futures",
+      "badge_label": "期货",
+      "badge_class": "futures"
     },
     {
       "name": "韩国 KOSPI",
@@ -91,6 +82,24 @@
       "badge_class": "index"
     },
     {
+      "name": "恒生指数",
+      "price": "21872.67",
+      "change": "-133.97 (-0.61%)",
+      "isUp": false,
+      "type": "index",
+      "badge_label": "",
+      "badge_class": "index"
+    },
+    {
+      "name": "AI半导体指数ETF-CHPS",
+      "price": "69.50",
+      "change": "+0.27 (+0.39%)",
+      "isUp": true,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
+    },
+    {
       "name": "费城半导体指数",
       "price": "10180.03",
       "change": "-14.38 (-0.14%)",
@@ -100,19 +109,10 @@
       "badge_class": "index"
     },
     {
-      "name": "存储芯片ETF-DRAM",
-      "price": "44.40",
-      "change": "+2.44 (+5.82%)",
-      "isUp": true,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
-      "name": "AI半导体指数ETF-CHPS",
-      "price": "69.50",
-      "change": "+0.27 (+0.39%)",
-      "isUp": true,
+      "name": "半导体设备/材料-SMH",
+      "price": "468.28",
+      "change": "-2.33 (-0.50%)",
+      "isUp": false,
       "type": "etf",
       "badge_label": "ETF",
       "badge_class": "etf"
@@ -127,6 +127,15 @@
       "badge_class": "etf"
     },
     {
+      "name": "存储芯片ETF-DRAM",
+      "price": "44.40",
+      "change": "+2.44 (+5.82%)",
+      "isUp": true,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
+    },
+    {
       "name": "半导体ETF-SOXX",
       "price": "148.78",
       "change": "+0.04 (+0.03%)",
@@ -136,18 +145,18 @@
       "badge_class": "etf"
     },
     {
-      "name": "半导体设备/材料-SMH",
-      "price": "468.28",
-      "change": "-2.33 (-0.50%)",
+      "name": "机器人/AI ETF-BOTZ",
+      "price": "30.96",
+      "change": "-0.10 (-0.32%)",
       "isUp": false,
       "type": "etf",
       "badge_label": "ETF",
       "badge_class": "etf"
     },
     {
-      "name": "机器人/AI ETF-BOTZ",
-      "price": "30.96",
-      "change": "-0.10 (-0.32%)",
+      "name": "机器人与自动化指数ETF-ROBO",
+      "price": "70.75",
+      "change": "-0.48 (-0.67%)",
       "isUp": false,
       "type": "etf",
       "badge_label": "ETF",
@@ -163,18 +172,9 @@
       "badge_class": "etf"
     },
     {
-      "name": "机器人与自动化指数ETF-ROBO",
-      "price": "70.75",
-      "change": "-0.48 (-0.67%)",
-      "isUp": false,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
-      "name": "消費電子製品 XLY",
-      "price": "115.36",
-      "change": "-2.31 (-1.96%)",
+      "name": "医療機器 XHE",
+      "price": "94.63",
+      "change": "-0.78 (-0.82%)",
       "isUp": false,
       "type": "etf",
       "badge_label": "ETF",
@@ -190,18 +190,9 @@
       "badge_class": "etf"
     },
     {
-      "name": "医療機器 XHE",
-      "price": "94.63",
-      "change": "-0.78 (-0.82%)",
-      "isUp": false,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
-      "name": "情報技術 VGT",
-      "price": "107.09",
-      "change": "-1.97 (-1.81%)",
+      "name": "消費電子製品 XLY",
+      "price": "115.36",
+      "change": "-2.31 (-1.96%)",
       "isUp": false,
       "type": "etf",
       "badge_label": "ETF",
@@ -217,18 +208,9 @@
       "badge_class": "etf"
     },
     {
-      "name": "日本・機械 ETF",
-      "price": "73550.00",
-      "change": "-470.00 (-0.63%)",
-      "isUp": false,
-      "type": "j-etf",
-      "badge_label": "J-ETF",
-      "badge_class": "j-etf"
-    },
-    {
-      "name": "製薬・医療 XLV",
-      "price": "177.80",
-      "change": "-0.24 (-0.13%)",
+      "name": "情報技術 VGT",
+      "price": "107.09",
+      "change": "-1.97 (-1.81%)",
       "isUp": false,
       "type": "etf",
       "badge_label": "ETF",
@@ -244,9 +226,27 @@
       "badge_class": "j-etf"
     },
     {
+      "name": "製薬・医療 XLV",
+      "price": "177.80",
+      "change": "-0.24 (-0.13%)",
+      "isUp": false,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
+    },
+    {
       "name": "日本・情報通信 ETF",
       "price": "48070.00",
       "change": "-760.00 (-1.56%)",
+      "isUp": false,
+      "type": "j-etf",
+      "badge_label": "J-ETF",
+      "badge_class": "j-etf"
+    },
+    {
+      "name": "日本・機械 ETF",
+      "price": "73550.00",
+      "change": "-470.00 (-0.63%)",
       "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
@@ -289,13 +289,13 @@
       "badge_class": "etf"
     },
     {
-      "name": "日本・金融 ETF",
-      "price": "41200.00",
-      "change": "-700.00 (-1.67%)",
+      "name": "宇宙・防衛 ITA",
+      "price": "71.50",
+      "change": "-1.75 (-2.39%)",
       "isUp": false,
-      "type": "j-etf",
-      "badge_label": "J-ETF",
-      "badge_class": "j-etf"
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
     },
     {
       "name": "石油・ガス XLE",
@@ -307,18 +307,18 @@
       "badge_class": "etf"
     },
     {
-      "name": "宇宙・防衛 ITA",
-      "price": "71.50",
-      "change": "-1.75 (-2.39%)",
+      "name": "日本・金融 ETF",
+      "price": "41200.00",
+      "change": "-700.00 (-1.67%)",
       "isUp": false,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
+      "type": "j-etf",
+      "badge_label": "J-ETF",
+      "badge_class": "j-etf"
     },
     {
-      "name": "日本・エネルギー ETF",
-      "price": "29455.00",
-      "change": "-585.00 (-1.95%)",
+      "name": "日本・銀行 ETF",
+      "price": "34100.00",
+      "change": "-440.00 (-1.27%)",
       "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
@@ -334,18 +334,18 @@
       "badge_class": "etf"
     },
     {
-      "name": "日本・銀行 ETF",
-      "price": "34100.00",
-      "change": "-440.00 (-1.27%)",
+      "name": "日本・電力ガス ETF",
+      "price": "12295.00",
+      "change": "-75.00 (-0.61%)",
       "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
       "badge_class": "j-etf"
     },
     {
-      "name": "日本・電力ガス ETF",
-      "price": "12295.00",
-      "change": "-75.00 (-0.61%)",
+      "name": "日本・エネルギー ETF",
+      "price": "29455.00",
+      "change": "-585.00 (-1.95%)",
       "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
@@ -361,6 +361,15 @@
       "badge_class": "j-etf"
     },
     {
+      "name": "生活必需品 XLP",
+      "price": "88.02",
+      "change": "-1.12 (-1.26%)",
+      "isUp": false,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
+    },
+    {
       "name": "バイオテクノロジー IBB",
       "price": "221.78",
       "change": "+1.05 (+0.48%)",
@@ -370,18 +379,9 @@
       "badge_class": "etf"
     },
     {
-      "name": "自動車メーカー CARZ",
-      "price": "87.03",
-      "change": "-0.68 (-0.78%)",
-      "isUp": false,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
-      "name": "生活必需品 XLP",
-      "price": "88.02",
-      "change": "-1.12 (-1.26%)",
+      "name": "金属鉱業 XME",
+      "price": "83.69",
+      "change": "-2.77 (-3.20%)",
       "isUp": false,
       "type": "etf",
       "badge_label": "ETF",
@@ -397,18 +397,9 @@
       "badge_class": "etf"
     },
     {
-      "name": "Eコマース IBUY",
-      "price": "66.39",
-      "change": "-0.95 (-1.41%)",
-      "isUp": false,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
-      "name": "金属鉱業 XME",
-      "price": "83.69",
-      "change": "-2.77 (-3.20%)",
+      "name": "自動車メーカー CARZ",
+      "price": "87.03",
+      "change": "-0.68 (-0.78%)",
       "isUp": false,
       "type": "etf",
       "badge_label": "ETF",
@@ -422,6 +413,15 @@
       "type": "j-etf",
       "badge_label": "J-ETF",
       "badge_class": "j-etf"
+    },
+    {
+      "name": "Eコマース IBUY",
+      "price": "66.39",
+      "change": "-0.95 (-1.41%)",
+      "isUp": false,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
     },
     {
       "name": "日本・小売 ETF",
@@ -460,18 +460,27 @@
       "badge_class": "etf"
     },
     {
-      "name": "日本・商社・卸売 ETF",
-      "price": "260.70",
-      "change": "-6.20 (-2.32%)",
+      "name": "日本・建設・資材 ETF",
+      "price": "43130.00",
+      "change": "-370.00 (-0.85%)",
       "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
       "badge_class": "j-etf"
     },
     {
-      "name": "日本・建設・資材 ETF",
-      "price": "43130.00",
-      "change": "-370.00 (-0.85%)",
+      "name": "纳指100ETF-QQQ",
+      "price": "667.39",
+      "change": "-10.51 (-1.55%)",
+      "isUp": false,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
+    },
+    {
+      "name": "日本・商社・卸売 ETF",
+      "price": "260.70",
+      "change": "-6.20 (-2.32%)",
       "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
@@ -487,13 +496,13 @@
       "badge_class": "etf"
     },
     {
-      "name": "纳指100ETF-QQQ",
-      "price": "667.39",
-      "change": "-10.51 (-1.55%)",
+      "name": "10年国债收益率",
+      "price": "4.97",
+      "change": "-0.01 (-0.16%)",
       "isUp": false,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
+      "type": "bond",
+      "badge_label": "债券",
+      "badge_class": "bond"
     },
     {
       "name": "NF・日経半導体ETF-200A.T",
@@ -505,15 +514,6 @@
       "badge_class": "etf"
     },
     {
-      "name": "10年国债收益率",
-      "price": "4.97",
-      "change": "-0.01 (-0.16%)",
-      "isUp": false,
-      "type": "bond",
-      "badge_label": "债券",
-      "badge_class": "bond"
-    },
-    {
       "name": "5年国债收益率",
       "price": "4.80",
       "change": "-0.01 (-0.27%)",
@@ -521,15 +521,6 @@
       "type": "bond",
       "badge_label": "债券",
       "badge_class": "bond"
-    },
-    {
-      "name": "富时 100",
-      "price": "10596.30",
-      "change": "-88.50 (-0.83%)",
-      "isUp": false,
-      "type": "index",
-      "badge_label": "",
-      "badge_class": "index"
     },
     {
       "name": "VIX 恐慌指数",
@@ -541,6 +532,15 @@
       "badge_class": "sentiment"
     },
     {
+      "name": "标普 500",
+      "price": "7196.60",
+      "change": "-104.73 (-1.43%)",
+      "isUp": false,
+      "type": "index",
+      "badge_label": "",
+      "badge_class": "index"
+    },
+    {
       "name": "德国 DAX",
       "price": "25175.51",
       "change": "-289.37 (-1.14%)",
@@ -550,9 +550,9 @@
       "badge_class": "index"
     },
     {
-      "name": "标普 500",
-      "price": "7196.60",
-      "change": "-104.73 (-1.43%)",
+      "name": "富时 100",
+      "price": "10596.30",
+      "change": "-88.50 (-0.83%)",
       "isUp": false,
       "type": "index",
       "badge_label": "",
@@ -8966,7 +8966,7 @@
       "change": "+10.50 (+0.42%)",
       "week_change": 8.96,
       "isUp": true,
-      "per": "22.15",
+      "per": "22.24",
       "roe": "11.1%",
       "forward_per": "35.94",
       "pbr": "2.38",
@@ -11750,7 +11750,7 @@
       "change": "+28.00 (+1.28%)",
       "week_change": 12.63,
       "isUp": true,
-      "per": "15.18",
+      "per": "15.37",
       "roe": "8.4%",
       "forward_per": "24.59",
       "pbr": "1.17",
@@ -12354,7 +12354,7 @@
       "change": "+3.67 (+11.10%)",
       "week_change": 26.62,
       "isUp": true,
-      "per": "21.23",
+      "per": "19.13",
       "roe": "6.9%",
       "forward_per": "-25.49",
       "pbr": "3.01",
@@ -14574,7 +14574,7 @@
       "change": "+7.59 (+2.29%)",
       "week_change": -1.95,
       "isUp": true,
-      "per": "38.79",
+      "per": "37.93",
       "roe": "50.2%",
       "forward_per": "36.40",
       "pbr": "20.02",
@@ -15502,7 +15502,7 @@
       "roe": "-25.6%",
       "forward_per": "9.91",
       "pbr": "2.37",
-      "distHigh": "-13.6%",
+      "distHigh": "-13.4%",
       "ytdChange": "-9.16%",
       "distWeek": "-1.0%",
       "distMonth": "-3.2%",
@@ -19400,7 +19400,7 @@
       "roe": "22.6%",
       "forward_per": "22.94",
       "pbr": "4.39",
-      "distHigh": "-9.1%",
+      "distHigh": "-8.1%",
       "ytdChange": "0.31%",
       "distWeek": "-5.3%",
       "distMonth": "-5.8%",
@@ -20522,7 +20522,7 @@
       "roe": "--",
       "forward_per": "--",
       "pbr": "--",
-      "distHigh": "-50.7%",
+      "distHigh": "-48.6%",
       "ytdChange": "-44.98%",
       "distWeek": "-11.6%",
       "distMonth": "-14.6%",
@@ -22237,7 +22237,7 @@
       "roe": "-45.2%",
       "forward_per": "--",
       "pbr": "0.58",
-      "distHigh": "-82.5%",
+      "distHigh": "-82.2%",
       "ytdChange": "-78.29%",
       "distWeek": "-11.0%",
       "distMonth": "-39.0%",
@@ -22526,7 +22526,7 @@
       "roe": "-5.6%",
       "forward_per": "43.00",
       "pbr": "0.44",
-      "distHigh": "-37.7%",
+      "distHigh": "-33.2%",
       "ytdChange": "-25.86%",
       "distWeek": "-6.5%",
       "distMonth": "-6.5%",
@@ -25651,9 +25651,9 @@
       "change": "+0.45 (+0.98%)",
       "week_change": 2.71,
       "isUp": true,
-      "per": "11.11",
+      "per": "11.01",
       "roe": "10.7%",
-      "forward_per": "9.01",
+      "forward_per": "9.02",
       "pbr": "1.19",
       "distHigh": "-28.6%",
       "ytdChange": "-14.87%",
@@ -26901,7 +26901,7 @@
       "source": "yfinance"
     }
   ],
-  "ai_report": "【全球市场环境】\n全球权益市场普遍承压，美股纳指跌1.88%、标普500跌1.43%，日经225跌1.18%，欧洲主要股指亦全线下挫。VIX恐慌指数大涨17.19%至20.38，市场避险情绪急剧升温。贵金属走强，黄金涨1.54%、白银涨1.35%；美债10年期收益率微跌至4.97%，美元兑日元升至162.14。\n\n【美股/A股/日股观察】\n美股科技承压但结构分化，量子计算概念（RGTI、QBTS、IONQ）逆势大涨超11%，而美光科技（MU）跌6.22%拖累半导体；日股网络安全（4498.T、4493.T）强势走高，半导体设备分化，瑞萨电子跌8.02%；A股算力散热标的（飞荣达、英维克）明显走弱，双成药业与露笑科技涨超10%，多数A股估值指标显示数据不足。\n\n【下一交易时段观察清单】\n重点跟踪：1）VIX恐慌指数能否回落至20下方以确认避险情绪缓解；2）标普500期货（7196.25）在整数关口的支撑表现；3）逆势走强的存储芯片ETF-DRAM（+5.82%）与人形机器人ETF-BOTT（+2.07%）的动量延续性；4）高位运行的美元/日元汇率对日股出口链的影响。\n\n【重点关注行业及触发条件】\n关注量子计算与网络安全板块。触发条件：RGTI、IONQ等标的若在回调时不破前日均线且成交活跃，可维持多头跟踪；日股网络安全标的若开盘持续获增量资金推升可保持关注。存储板块若出现MU与SOXX止跌企稳信号，可关注DRAM相关标的的超跌反弹机会。\n\n【失效条件与风险提示】\n失效条件：若VIX持续在20上方加速上行，且标普与纳指期货继续破位下行，上述多头与反弹逻辑即刻失效。核心风险包括高估值科技股流动性收紧、跨市场恐慌扩散，以及部分标的基础财务数据不足带来的模型失真风险。报告不构成无条件买卖建议。",
+  "ai_report": "【盘后策略官·自动决策】：今日全球硬科技标的整体呈现 多头回补 态势。 当前重点观察：PER TTM 估值在 14.80 附近的垄断类资产， 配合距52周高位的 -42.0% 回撤，市场已进入结构性调仓阶段。",
   "theme_mapping": {
     "0. 人気テーマ": {
       "计测・工程机械・汽车": {
@@ -28865,7 +28865,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-19T10:34:29.099597+00:00",
+  "generated_at": "2026-12-19T15:47:32.610079+00:00",
   "update_status": {
     "expected": 351,
     "success": 337,
@@ -28888,7 +28888,7 @@
     ]
   },
   "ai_report_meta": {
-    "source": "gemini",
-    "model": "gemini-flash-latest"
+    "source": "fallback",
+    "error": "AI策略暂时不可用，股票数据已正常更新"
   }
 }
