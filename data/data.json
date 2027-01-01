@@ -1,40 +1,58 @@
 {
   "macro": [
     {
-      "name": "WTI 原油",
-      "price": "76.36",
-      "change": "-4.28 (-5.31%)",
-      "isUp": false,
+      "name": "标普 500 期货",
+      "price": "7391.50",
+      "change": "+76.00 (+1.04%)",
+      "isUp": true,
       "type": "futures",
       "badge_label": "期货",
       "badge_class": "futures"
     },
     {
       "name": "美元/日元",
-      "price": "162.74",
-      "change": "+0.31 (+0.19%)",
-      "isUp": true,
+      "price": "162.43",
+      "change": "-0.12 (-0.08%)",
+      "isUp": false,
       "type": "forex",
       "badge_label": "FX",
       "badge_class": "forex"
     },
     {
-      "name": "白银",
-      "price": "40.27",
-      "change": "-2.27 (-5.33%)",
+      "name": "WTI 原油",
+      "price": "76.36",
+      "change": "-4.51 (-5.58%)",
+      "isUp": false,
+      "type": "futures",
+      "badge_label": "期货",
+      "badge_class": "futures"
+    },
+    {
+      "name": "日经 225",
+      "price": "60755.81",
+      "change": "-304.65 (-0.50%)",
+      "isUp": false,
+      "type": "index",
+      "badge_label": "",
+      "badge_class": "index"
+    },
+    {
+      "name": "铜",
+      "price": "5.43",
+      "change": "-0.55 (-9.18%)",
       "isUp": false,
       "type": "commodity",
       "badge_label": "商品",
       "badge_class": "commodity"
     },
     {
-      "name": "标普 500 期货",
-      "price": "7391.50",
-      "change": "+85.50 (+1.17%)",
-      "isUp": true,
-      "type": "futures",
-      "badge_label": "期货",
-      "badge_class": "futures"
+      "name": "白银",
+      "price": "40.27",
+      "change": "-2.17 (-5.11%)",
+      "isUp": false,
+      "type": "commodity",
+      "badge_label": "商品",
+      "badge_class": "commodity"
     },
     {
       "name": "纳斯达克综合",
@@ -48,34 +66,16 @@
     {
       "name": "黄金",
       "price": "3533.60",
-      "change": "-55.30 (-1.54%)",
+      "change": "-63.10 (-1.75%)",
       "isUp": false,
       "type": "commodity",
       "badge_label": "商品",
       "badge_class": "commodity"
     },
     {
-      "name": "铜",
-      "price": "5.43",
-      "change": "-0.59 (-9.85%)",
-      "isUp": false,
-      "type": "commodity",
-      "badge_label": "商品",
-      "badge_class": "commodity"
-    },
-    {
-      "name": "韩国 KOSPI",
-      "price": "5238.44",
-      "change": "+60.64 (+1.17%)",
-      "isUp": true,
-      "type": "index",
-      "badge_label": "",
-      "badge_class": "index"
-    },
-    {
-      "name": "日经 225",
-      "price": "60755.81",
-      "change": "-304.65 (-0.50%)",
+      "name": "恒生指数",
+      "price": "22723.81",
+      "change": "-49.67 (-0.22%)",
       "isUp": false,
       "type": "index",
       "badge_label": "",
@@ -91,6 +91,24 @@
       "badge_class": "index"
     },
     {
+      "name": "AI基础设施ETF-TCAI",
+      "price": "35.99",
+      "change": "+0.56 (+1.58%)",
+      "isUp": true,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
+    },
+    {
+      "name": "韩国 KOSPI",
+      "price": "5238.44",
+      "change": "+60.64 (+1.17%)",
+      "isUp": true,
+      "type": "index",
+      "badge_label": "",
+      "badge_class": "index"
+    },
+    {
       "name": "AI半导体指数ETF-CHPS",
       "price": "64.57",
       "change": "+0.92 (+1.44%)",
@@ -100,13 +118,13 @@
       "badge_class": "etf"
     },
     {
-      "name": "恒生指数",
-      "price": "22496.09",
-      "change": "-227.72 (-1.00%)",
-      "isUp": false,
-      "type": "index",
-      "badge_label": "",
-      "badge_class": "index"
+      "name": "半导体设备/材料-SMH",
+      "price": "437.14",
+      "change": "+6.10 (+1.42%)",
+      "isUp": true,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
     },
     {
       "name": "存储芯片ETF-DRAM",
@@ -127,18 +145,9 @@
       "badge_class": "etf"
     },
     {
-      "name": "半导体设备/材料-SMH",
-      "price": "437.14",
-      "change": "+6.10 (+1.42%)",
-      "isUp": true,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
-      "name": "AI基础设施ETF-TCAI",
-      "price": "35.99",
-      "change": "+0.56 (+1.58%)",
+      "name": "机器人/AI ETF-BOTZ",
+      "price": "30.89",
+      "change": "+0.03 (+0.10%)",
       "isUp": true,
       "type": "etf",
       "badge_label": "ETF",
@@ -172,27 +181,18 @@
       "badge_class": "etf"
     },
     {
-      "name": "産業機械 XLI",
-      "price": "167.89",
-      "change": "+2.50 (+1.51%)",
-      "isUp": true,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
-      "name": "机器人/AI ETF-BOTZ",
-      "price": "30.89",
-      "change": "+0.03 (+0.10%)",
-      "isUp": true,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
       "name": "消費電子製品 XLY",
       "price": "117.68",
       "change": "+0.85 (+0.73%)",
+      "isUp": true,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
+    },
+    {
+      "name": "産業機械 XLI",
+      "price": "167.89",
+      "change": "+2.50 (+1.51%)",
       "isUp": true,
       "type": "etf",
       "badge_label": "ETF",
@@ -217,27 +217,9 @@
       "badge_class": "etf"
     },
     {
-      "name": "製薬・医療 XLV",
-      "price": "180.70",
-      "change": "+1.04 (+0.58%)",
-      "isUp": true,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
       "name": "日本・電機精密 ETF",
       "price": "58920.00",
       "change": "-80.00 (-0.14%)",
-      "isUp": false,
-      "type": "j-etf",
-      "badge_label": "J-ETF",
-      "badge_class": "j-etf"
-    },
-    {
-      "name": "日本・情報通信 ETF",
-      "price": "49550.00",
-      "change": "-1170.00 (-2.31%)",
       "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
@@ -253,19 +235,37 @@
       "badge_class": "j-etf"
     },
     {
-      "name": "日本・医薬品 ETF",
-      "price": "33960.00",
-      "change": "-210.00 (-0.61%)",
+      "name": "日本・機械 ETF",
+      "price": "78100.00",
+      "change": "+370.00 (+0.48%)",
+      "isUp": true,
+      "type": "j-etf",
+      "badge_label": "J-ETF",
+      "badge_class": "j-etf"
+    },
+    {
+      "name": "製薬・医療 XLV",
+      "price": "180.70",
+      "change": "+1.04 (+0.58%)",
+      "isUp": true,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
+    },
+    {
+      "name": "日本・情報通信 ETF",
+      "price": "49550.00",
+      "change": "-1170.00 (-2.31%)",
       "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
       "badge_class": "j-etf"
     },
     {
-      "name": "日本・機械 ETF",
-      "price": "78100.00",
-      "change": "+370.00 (+0.48%)",
-      "isUp": true,
+      "name": "日本・医薬品 ETF",
+      "price": "33960.00",
+      "change": "-210.00 (-0.61%)",
+      "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
       "badge_class": "j-etf"
@@ -280,10 +280,19 @@
       "badge_class": "etf"
     },
     {
-      "name": "石油・ガス XLE",
-      "price": "62.67",
-      "change": "-0.07 (-0.11%)",
-      "isUp": false,
+      "name": "銀行 KBE",
+      "price": "56.24",
+      "change": "+0.18 (+0.32%)",
+      "isUp": true,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
+    },
+    {
+      "name": "宇宙・防衛 ITA",
+      "price": "74.83",
+      "change": "+1.40 (+1.91%)",
+      "isUp": true,
       "type": "etf",
       "badge_label": "ETF",
       "badge_class": "etf"
@@ -296,6 +305,15 @@
       "type": "j-etf",
       "badge_label": "J-ETF",
       "badge_class": "j-etf"
+    },
+    {
+      "name": "石油・ガス XLE",
+      "price": "62.67",
+      "change": "-0.07 (-0.11%)",
+      "isUp": false,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
     },
     {
       "name": "日本・銀行 ETF",
@@ -325,27 +343,18 @@
       "badge_class": "etf"
     },
     {
-      "name": "宇宙・防衛 ITA",
-      "price": "74.83",
-      "change": "+1.40 (+1.91%)",
-      "isUp": true,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
-      "name": "日本・電力ガス ETF",
-      "price": "12875.00",
-      "change": "-120.00 (-0.92%)",
+      "name": "防衛テック ETF",
+      "price": "843.00",
+      "change": "-2.00 (-0.24%)",
       "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
       "badge_class": "j-etf"
     },
     {
-      "name": "防衛テック ETF",
-      "price": "843.00",
-      "change": "-2.00 (-0.24%)",
+      "name": "日本・電力ガス ETF",
+      "price": "12875.00",
+      "change": "-120.00 (-0.92%)",
       "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
@@ -361,15 +370,6 @@
       "badge_class": "etf"
     },
     {
-      "name": "自動車メーカー CARZ",
-      "price": "86.63",
-      "change": "+0.41 (+0.47%)",
-      "isUp": true,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
       "name": "バイオテクノロジー IBB",
       "price": "218.23",
       "change": "+1.08 (+0.50%)",
@@ -379,27 +379,9 @@
       "badge_class": "etf"
     },
     {
-      "name": "銀行 KBE",
-      "price": "56.24",
-      "change": "+0.18 (+0.32%)",
-      "isUp": true,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
-      "name": "日本・食品 ETF",
-      "price": "47400.00",
-      "change": "-450.00 (-0.94%)",
-      "isUp": false,
-      "type": "j-etf",
-      "badge_label": "J-ETF",
-      "badge_class": "j-etf"
-    },
-    {
-      "name": "Eコマース IBUY",
-      "price": "66.16",
-      "change": "+0.32 (+0.49%)",
+      "name": "ディスカウントストア XRT",
+      "price": "83.32",
+      "change": "+0.64 (+0.77%)",
       "isUp": true,
       "type": "etf",
       "badge_label": "ETF",
@@ -415,6 +397,24 @@
       "badge_class": "etf"
     },
     {
+      "name": "Eコマース IBUY",
+      "price": "66.16",
+      "change": "+0.32 (+0.49%)",
+      "isUp": true,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
+    },
+    {
+      "name": "日本・食品 ETF",
+      "price": "47400.00",
+      "change": "-450.00 (-0.94%)",
+      "isUp": false,
+      "type": "j-etf",
+      "badge_label": "J-ETF",
+      "badge_class": "j-etf"
+    },
+    {
       "name": "日本・小売 ETF",
       "price": "38770.00",
       "change": "-330.00 (-0.84%)",
@@ -424,9 +424,27 @@
       "badge_class": "j-etf"
     },
     {
+      "name": "自動車メーカー CARZ",
+      "price": "86.63",
+      "change": "+0.41 (+0.48%)",
+      "isUp": true,
+      "type": "etf",
+      "badge_label": "ETF",
+      "badge_class": "etf"
+    },
+    {
       "name": "日本・鉄鋼非鉄 ETF",
       "price": "45930.00",
       "change": "-320.00 (-0.69%)",
+      "isUp": false,
+      "type": "j-etf",
+      "badge_label": "J-ETF",
+      "badge_class": "j-etf"
+    },
+    {
+      "name": "日本・不動産 ETF",
+      "price": "53520.00",
+      "change": "-390.00 (-0.72%)",
       "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
@@ -451,9 +469,9 @@
       "badge_class": "j-etf"
     },
     {
-      "name": "日本・不動産 ETF",
-      "price": "53520.00",
-      "change": "-390.00 (-0.72%)",
+      "name": "日本・商社・卸売 ETF",
+      "price": "277.30",
+      "change": "-3.70 (-1.32%)",
       "isUp": false,
       "type": "j-etf",
       "badge_label": "J-ETF",
@@ -469,19 +487,10 @@
       "badge_class": "etf"
     },
     {
-      "name": "日本・商社・卸売 ETF",
-      "price": "277.30",
-      "change": "-3.70 (-1.32%)",
+      "name": "NF・日経半導体ETF-200A.T",
+      "price": "3109.00",
+      "change": "-13.00 (-0.42%)",
       "isUp": false,
-      "type": "j-etf",
-      "badge_label": "J-ETF",
-      "badge_class": "j-etf"
-    },
-    {
-      "name": "ディスカウントストア XRT",
-      "price": "83.32",
-      "change": "+0.64 (+0.77%)",
-      "isUp": true,
       "type": "etf",
       "badge_label": "ETF",
       "badge_class": "etf"
@@ -496,6 +505,15 @@
       "badge_class": "etf"
     },
     {
+      "name": "5年国债收益率",
+      "price": "4.87",
+      "change": "-0.16 (-3.20%)",
+      "isUp": false,
+      "type": "bond",
+      "badge_label": "债券",
+      "badge_class": "bond"
+    },
+    {
       "name": "10年国债收益率",
       "price": "5.06",
       "change": "-0.14 (-2.77%)",
@@ -505,31 +523,13 @@
       "badge_class": "bond"
     },
     {
-      "name": "NF・日経半導体ETF-200A.T",
-      "price": "3109.00",
-      "change": "-13.00 (-0.42%)",
+      "name": "富时 100",
+      "price": "10948.60",
+      "change": "-11.70 (-0.11%)",
       "isUp": false,
-      "type": "etf",
-      "badge_label": "ETF",
-      "badge_class": "etf"
-    },
-    {
-      "name": "VIX 恐慌指数",
-      "price": "16.82",
-      "change": "-0.87 (-4.92%)",
-      "isUp": false,
-      "type": "sentiment",
-      "badge_label": "情绪",
-      "badge_class": "sentiment"
-    },
-    {
-      "name": "5年国债收益率",
-      "price": "4.87",
-      "change": "-0.16 (-3.20%)",
-      "isUp": false,
-      "type": "bond",
-      "badge_label": "债券",
-      "badge_class": "bond"
+      "type": "index",
+      "badge_label": "",
+      "badge_class": "index"
     },
     {
       "name": "标普 500",
@@ -541,19 +541,19 @@
       "badge_class": "index"
     },
     {
-      "name": "富时 100",
-      "price": "10945.50",
-      "change": "-3.10 (-0.03%)",
+      "name": "VIX 恐慌指数",
+      "price": "16.82",
+      "change": "-0.87 (-4.92%)",
       "isUp": false,
-      "type": "index",
-      "badge_label": "",
-      "badge_class": "index"
+      "type": "sentiment",
+      "badge_label": "情绪",
+      "badge_class": "sentiment"
     },
     {
       "name": "法国 CAC 40",
-      "price": "8396.09",
-      "change": "-8.92 (-0.11%)",
-      "isUp": false,
+      "price": "8405.01",
+      "change": "+27.09 (+0.32%)",
+      "isUp": true,
       "type": "index",
       "badge_label": "",
       "badge_class": "index"
@@ -664,14 +664,14 @@
         "score": 60,
         "confidence": "中",
         "rsi": 58.8,
-        "volume_ratio": 1.01,
+        "volume_ratio": 1.02,
         "plan": "触发：放量突破近1周高点 143.57；失效：跌回MA5 139.06 下方"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 1.01
+        "volume_ratio": 1.02
       },
       "source": "yfinance"
     },
@@ -865,14 +865,14 @@
         "score": 30,
         "confidence": "中",
         "rsi": 55.3,
-        "volume_ratio": 1.01,
+        "volume_ratio": 1.02,
         "plan": "触发：重新站上MA5 57.02 且量比>1.2；失效：跌破近1周低位"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 1.01
+        "volume_ratio": 1.02
       },
       "source": "yfinance"
     },
@@ -1168,14 +1168,14 @@
         "score": 30,
         "confidence": "中",
         "rsi": 58.1,
-        "volume_ratio": 1.09,
+        "volume_ratio": 1.1,
         "plan": "触发：重新站上MA5 159.13 且量比>1.2；失效：跌破近1周低位"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 1.09
+        "volume_ratio": 1.1
       },
       "source": "yfinance"
     },
@@ -1232,14 +1232,14 @@
         "score": 30,
         "confidence": "中",
         "rsi": 61.2,
-        "volume_ratio": 1.01,
+        "volume_ratio": 1.02,
         "plan": "触发：重新站上MA5 179.73 且量比>1.2；失效：跌破近1周低位"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 1.01
+        "volume_ratio": 1.02
       },
       "source": "yfinance"
     },
@@ -2552,14 +2552,14 @@
         "score": 20,
         "confidence": "高",
         "rsi": 45.9,
-        "volume_ratio": 1.1,
+        "volume_ratio": 1.11,
         "plan": "触发：重新站上MA5 719.38 且量比>1.2；失效：跌破近1周低位"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 1.1
+        "volume_ratio": 1.11
       },
       "source": "yfinance"
     },
@@ -3435,7 +3435,7 @@
       "change": "+0.20 (+0.39%)",
       "week_change": 2.35,
       "isUp": true,
-      "per": "22.50",
+      "per": "22.60",
       "roe": "6.1%",
       "forward_per": "16.01",
       "pbr": "1.19",
@@ -7407,14 +7407,14 @@
         "score": 20,
         "confidence": "高",
         "rsi": 45.9,
-        "volume_ratio": 1.13,
+        "volume_ratio": 1.14,
         "plan": "触发：重新站上MA5 295.38 且量比>1.2；失效：跌破近1周低位"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 1.13
+        "volume_ratio": 1.14
       },
       "source": "yfinance"
     },
@@ -9676,14 +9676,14 @@
         "score": 20,
         "confidence": "高",
         "rsi": 50.1,
-        "volume_ratio": 1.01,
+        "volume_ratio": 1.03,
         "plan": "触发：重新站上MA5 248.32 且量比>1.2；失效：跌破近1周低位"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 1.01
+        "volume_ratio": 1.03
       },
       "source": "yfinance"
     },
@@ -10646,14 +10646,14 @@
         "score": 60,
         "confidence": "中",
         "rsi": 69.6,
-        "volume_ratio": 0.83,
+        "volume_ratio": 0.84,
         "plan": "触发：放量突破近1周高点 282.93；失效：跌回MA5 274.55 下方"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 0.83
+        "volume_ratio": 0.84
       },
       "source": "yfinance"
     },
@@ -10712,34 +10712,34 @@
         "配电系统",
         "液冷"
       ],
-      "price": "250.66",
-      "change": "-0.34 (-0.14%)",
-      "week_change": -0.46,
+      "price": "247.01",
+      "change": "-3.99 (-1.59%)",
+      "week_change": -1.91,
       "isUp": false,
-      "per": "25.81",
+      "per": "25.44",
       "roe": "18.6%",
-      "forward_per": "24.34",
-      "pbr": "5.13",
-      "distHigh": "-32.2%",
+      "forward_per": "23.98",
+      "pbr": "5.05",
+      "distHigh": "-33.2%",
       "ytdChange": "0.00%",
-      "distWeek": "-3.7%",
-      "distMonth": "-3.7%",
+      "distWeek": "-5.2%",
+      "distMonth": "-5.2%",
       "trend": "牛市多头",
       "intraday_signal": {
-        "label": "日内偏强",
+        "label": "偏强观察",
         "class": "signal-up",
-        "reason": "综合分 75/100 · 置信度高 · RSI 67 · 量比 0.0x",
-        "score": 75,
-        "confidence": "高",
-        "rsi": 66.6,
-        "volume_ratio": 0.0,
-        "plan": "触发：放量突破近1周高点 260.25；失效：跌回MA5 252.17 下方"
+        "reason": "综合分 60/100 · 置信度中 · RSI 60 · 量比 0.7x",
+        "score": 60,
+        "confidence": "中",
+        "rsi": 59.9,
+        "volume_ratio": 0.7,
+        "plan": "触发：放量突破近1周高点 260.53；失效：跌回MA5 251.44 下方"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 0.0
+        "volume_ratio": 0.7
       },
       "source": "yfinance"
     },
@@ -10893,14 +10893,14 @@
         "score": 10,
         "confidence": "高",
         "rsi": 54.3,
-        "volume_ratio": 1.21,
+        "volume_ratio": 1.24,
         "plan": "触发：重新站上MA5 182.66 且量比>1.2；失效：跌破近1周低位"
       },
       "flow_proxy": {
         "label": "偏流出",
         "class": "signal-down",
         "reason": "空头趋势且量能高于均值",
-        "volume_ratio": 1.21
+        "volume_ratio": 1.24
       },
       "source": "yfinance"
     },
@@ -12145,14 +12145,14 @@
         "score": 45,
         "confidence": "低",
         "rsi": 58.8,
-        "volume_ratio": 1.08,
+        "volume_ratio": 1.09,
         "plan": "触发：重新站上MA5 286.38 且量比>1.2；失效：跌破近1周低位"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 1.08
+        "volume_ratio": 1.09
       },
       "source": "yfinance"
     },
@@ -12220,14 +12220,14 @@
         "score": 60,
         "confidence": "中",
         "rsi": 60.8,
-        "volume_ratio": 0.83,
+        "volume_ratio": 0.84,
         "plan": "触发：放量突破近1周高点 60.27；失效：跌回MA5 55.34 下方"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 0.83
+        "volume_ratio": 0.84
       },
       "source": "yfinance"
     },
@@ -12370,14 +12370,14 @@
         "score": 50,
         "confidence": "低",
         "rsi": 55.4,
-        "volume_ratio": 1.89,
+        "volume_ratio": 1.93,
         "plan": "触发：放量突破近1周高点 34.96；失效：跌回MA5 31.81 下方"
       },
       "flow_proxy": {
         "label": "疑似流出",
         "class": "signal-down",
         "reason": "下跌伴随明显放量",
-        "volume_ratio": 1.89
+        "volume_ratio": 1.93
       },
       "source": "yfinance"
     },
@@ -12493,9 +12493,9 @@
       "change": "-0.57 (-5.44%)",
       "week_change": -7.13,
       "isUp": false,
-      "per": "-45.21",
+      "per": "-44.59",
       "roe": "-8.9%",
-      "forward_per": "-45.21",
+      "forward_per": "-44.59",
       "pbr": "6.26",
       "distHigh": "-64.7%",
       "ytdChange": "0.00%",
@@ -12595,14 +12595,14 @@
         "score": 40,
         "confidence": "中",
         "rsi": 50.9,
-        "volume_ratio": 1.31,
+        "volume_ratio": 1.32,
         "plan": "触发：放量突破近1周高点 288.58；失效：跌回MA5 283.13 下方"
       },
       "flow_proxy": {
         "label": "偏流入",
         "class": "signal-up",
         "reason": "多头趋势且量能高于均值",
-        "volume_ratio": 1.31
+        "volume_ratio": 1.32
       },
       "source": "yfinance"
     },
@@ -13518,7 +13518,7 @@
       "change": "+2.10 (+0.79%)",
       "week_change": 3.37,
       "isUp": true,
-      "per": "24.64",
+      "per": "24.85",
       "roe": "13.0%",
       "forward_per": "20.23",
       "pbr": "2.96",
@@ -14318,9 +14318,9 @@
       "change": "-0.36 (-1.43%)",
       "week_change": -13.06,
       "isUp": false,
-      "per": "-16.36",
+      "per": "-16.49",
       "roe": "-43.2%",
-      "forward_per": "-16.36",
+      "forward_per": "-16.49",
       "pbr": "4.32",
       "distHigh": "-81.5%",
       "ytdChange": "0.00%",
@@ -14574,7 +14574,7 @@
       "change": "-10.47 (-2.98%)",
       "week_change": -4.12,
       "isUp": false,
-      "per": "39.51",
+      "per": "38.97",
       "roe": "50.2%",
       "forward_per": "36.49",
       "pbr": "20.11",
@@ -14586,18 +14586,18 @@
       "intraday_signal": {
         "label": "日内偏弱",
         "class": "signal-down",
-        "reason": "综合分 20/100 · 置信度高 · RSI 53 · 量比 1.2x",
-        "score": 20,
+        "reason": "综合分 10/100 · 置信度高 · RSI 53 · 量比 1.2x",
+        "score": 10,
         "confidence": "高",
         "rsi": 53.3,
-        "volume_ratio": 1.19,
+        "volume_ratio": 1.23,
         "plan": "触发：重新站上MA5 353.15 且量比>1.2；失效：跌破近1周低位"
       },
       "flow_proxy": {
-        "label": "资金观望",
-        "class": "signal-flat",
-        "reason": "量能未出现明显异常",
-        "volume_ratio": 1.19
+        "label": "偏流出",
+        "class": "signal-down",
+        "reason": "空头趋势且量能高于均值",
+        "volume_ratio": 1.23
       },
       "source": "yfinance"
     },
@@ -14718,14 +14718,14 @@
         "score": 10,
         "confidence": "高",
         "rsi": 51.7,
-        "volume_ratio": 1.21,
+        "volume_ratio": 1.22,
         "plan": "触发：重新站上MA5 160.88 且量比>1.2；失效：跌破近1周低位"
       },
       "flow_proxy": {
         "label": "偏流出",
         "class": "signal-down",
         "reason": "空头趋势且量能高于均值",
-        "volume_ratio": 1.21
+        "volume_ratio": 1.22
       },
       "source": "yfinance"
     },
@@ -14762,34 +14762,34 @@
       "tag_ids": [
         "ai应用"
       ],
-      "price": "54.92",
-      "change": "-0.36 (-0.65%)",
-      "week_change": -2.24,
+      "price": "54.82",
+      "change": "-0.46 (-0.83%)",
+      "week_change": -2.42,
       "isUp": false,
-      "per": "24.19",
+      "per": "24.15",
       "roe": "23.5%",
-      "forward_per": "23.92",
-      "pbr": "5.77",
-      "distHigh": "-14.7%",
+      "forward_per": "23.88",
+      "pbr": "5.76",
+      "distHigh": "-14.8%",
       "ytdChange": "0.00%",
-      "distWeek": "-5.5%",
-      "distMonth": "-5.5%",
+      "distWeek": "-3.5%",
+      "distMonth": "-3.5%",
       "trend": "牛市多头",
       "intraday_signal": {
         "label": "日内偏强",
         "class": "signal-up",
-        "reason": "综合分 75/100 · 置信度高 · RSI 58 · 量比 0.1x",
+        "reason": "综合分 75/100 · 置信度高 · RSI 58 · 量比 0.9x",
         "score": 75,
         "confidence": "高",
-        "rsi": 58.2,
-        "volume_ratio": 0.11,
-        "plan": "触发：放量突破近1周高点 58.13；失效：跌回MA5 55.59 下方"
+        "rsi": 57.5,
+        "volume_ratio": 0.92,
+        "plan": "触发：放量突破近1周高点 56.83；失效：跌回MA5 55.57 下方"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 0.11
+        "volume_ratio": 0.92
       },
       "source": "yfinance"
     },
@@ -20092,7 +20092,7 @@
       "change": "-12.00 (-0.38%)",
       "week_change": 4.17,
       "isUp": false,
-      "per": "10.60",
+      "per": "10.56",
       "roe": "9.5%",
       "forward_per": "12.16",
       "pbr": "0.94",
@@ -22473,14 +22473,14 @@
         "score": 40,
         "confidence": "中",
         "rsi": 42.6,
-        "volume_ratio": 0.79,
+        "volume_ratio": 0.8,
         "plan": "触发：重新站上MA5 5.39 且量比>1.2；失效：跌破近1周低位"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 0.79
+        "volume_ratio": 0.8
       },
       "source": "yfinance"
     },
@@ -22609,14 +22609,14 @@
         "score": 90,
         "confidence": "高",
         "rsi": 47.2,
-        "volume_ratio": 1.35,
+        "volume_ratio": 1.36,
         "plan": "触发：放量突破近1周高点 5.87；失效：跌回MA5 5.26 下方"
       },
       "flow_proxy": {
         "label": "偏流入",
         "class": "signal-up",
         "reason": "多头趋势且量能高于均值",
-        "volume_ratio": 1.35
+        "volume_ratio": 1.36
       },
       "source": "yfinance"
     },
@@ -25808,14 +25808,14 @@
         "score": 100,
         "confidence": "高",
         "rsi": 56.1,
-        "volume_ratio": 1.99,
+        "volume_ratio": 2.02,
         "plan": "触发：放量突破近1周高点 216.04；失效：跌回MA5 213.41 下方"
       },
       "flow_proxy": {
         "label": "疑似流入",
         "class": "signal-up",
         "reason": "上涨伴随明显放量",
-        "volume_ratio": 1.99
+        "volume_ratio": 2.02
       },
       "source": "yfinance"
     },
@@ -25851,18 +25851,18 @@
       "intraday_signal": {
         "label": "日内偏强",
         "class": "signal-up",
-        "reason": "综合分 75/100 · 置信度高 · RSI 52 · 量比 1.8x",
+        "reason": "综合分 75/100 · 置信度高 · RSI 52 · 量比 1.9x",
         "score": 75,
         "confidence": "高",
         "rsi": 52.3,
-        "volume_ratio": 1.77,
+        "volume_ratio": 1.88,
         "plan": "触发：放量突破近1周高点 53.98；失效：跌回MA5 52.98 下方"
       },
       "flow_proxy": {
         "label": "疑似流入",
         "class": "signal-up",
         "reason": "上涨伴随明显放量",
-        "volume_ratio": 1.77
+        "volume_ratio": 1.88
       },
       "source": "yfinance"
     },
@@ -25992,18 +25992,18 @@
       "intraday_signal": {
         "label": "日内偏强",
         "class": "signal-up",
-        "reason": "综合分 75/100 · 置信度高 · RSI 74 · 量比 1.1x",
+        "reason": "综合分 75/100 · 置信度高 · RSI 74 · 量比 1.2x",
         "score": 75,
         "confidence": "高",
         "rsi": 73.9,
-        "volume_ratio": 1.13,
+        "volume_ratio": 1.15,
         "plan": "触发：放量突破近1周高点 732.11；失效：跌回MA5 726.06 下方"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 1.13
+        "volume_ratio": 1.15
       },
       "source": "yfinance"
     },
@@ -26184,14 +26184,14 @@
         "score": 65,
         "confidence": "中",
         "rsi": 60.8,
-        "volume_ratio": 1.32,
+        "volume_ratio": 1.33,
         "plan": "触发：放量突破近1周高点 365.04；失效：跌回MA5 361.48 下方"
       },
       "flow_proxy": {
         "label": "偏流入",
         "class": "signal-up",
         "reason": "多头趋势且量能高于均值",
-        "volume_ratio": 1.32
+        "volume_ratio": 1.33
       },
       "source": "yfinance"
     },
@@ -26227,7 +26227,7 @@
       "intraday_signal": {
         "label": "日内偏强",
         "class": "signal-up",
-        "reason": "综合分 75/100 · 置信度高 · RSI 62 · 量比 0.8x",
+        "reason": "综合分 75/100 · 置信度高 · RSI 62 · 量比 0.9x",
         "score": 75,
         "confidence": "高",
         "rsi": 61.5,
@@ -26278,14 +26278,14 @@
         "score": 35,
         "confidence": "中",
         "rsi": 52.6,
-        "volume_ratio": 1.11,
+        "volume_ratio": 1.15,
         "plan": "触发：重新站上MA5 309.52 且量比>1.2；失效：跌破近1周低位"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 1.11
+        "volume_ratio": 1.15
       },
       "source": "yfinance"
     },
@@ -26352,34 +26352,34 @@
       "industry_id": "自选追加",
       "theme_ids": [],
       "tag_ids": [],
-      "price": "44.59",
-      "change": "+0.08 (+0.18%)",
-      "week_change": -2.58,
+      "price": "44.55",
+      "change": "+0.04 (+0.09%)",
+      "week_change": -2.67,
       "isUp": true,
-      "per": "12.25",
+      "per": "12.24",
       "roe": "18.9%",
-      "forward_per": "9.96",
+      "forward_per": "9.95",
       "pbr": "2.21",
-      "distHigh": "-45.9%",
+      "distHigh": "-46.0%",
       "ytdChange": "0.00%",
-      "distWeek": "-3.4%",
-      "distMonth": "-3.4%",
+      "distWeek": "-3.5%",
+      "distMonth": "-3.5%",
       "trend": "牛市多头",
       "intraday_signal": {
         "label": "偏强观察",
         "class": "signal-up",
-        "reason": "综合分 65/100 · 置信度中 · RSI 53 · 量比 0.2x",
+        "reason": "综合分 65/100 · 置信度中 · RSI 53 · 量比 1.0x",
         "score": 65,
         "confidence": "中",
-        "rsi": 53.3,
-        "volume_ratio": 0.2,
-        "plan": "触发：放量突破近1周高点 46.18；失效：跌回MA5 44.76 下方"
+        "rsi": 53.1,
+        "volume_ratio": 1.02,
+        "plan": "触发：放量突破近1周高点 46.18；失效：跌回MA5 44.75 下方"
       },
       "flow_proxy": {
         "label": "资金观望",
         "class": "signal-flat",
         "reason": "量能未出现明显异常",
-        "volume_ratio": 0.2
+        "volume_ratio": 1.02
       },
       "source": "yfinance"
     },
@@ -26446,9 +26446,9 @@
       "industry_id": "自选追加",
       "theme_ids": [],
       "tag_ids": [],
-      "price": "27.27",
-      "change": "-0.10 (-0.35%)",
-      "week_change": 0.65,
+      "price": "27.28",
+      "change": "-0.09 (-0.33%)",
+      "week_change": 0.66,
       "isUp": false,
       "per": "8.63",
       "roe": "11.4%",
@@ -26456,7 +26456,7 @@
       "pbr": "1.05",
       "distHigh": "-17.0%",
       "ytdChange": "0.00%",
-      "distWeek": "-1.5%",
+      "distWeek": "-1.4%",
       "distMonth": "-1.5%",
       "trend": "牛市多头",
       "intraday_signal": {
@@ -26465,7 +26465,7 @@
         "reason": "综合分 75/100 · 置信度高 · RSI 63 · 量比 1.0x",
         "score": 75,
         "confidence": "高",
-        "rsi": 62.5,
+        "rsi": 62.6,
         "volume_ratio": 0.96,
         "plan": "触发：放量突破近1周高点 27.68；失效：跌回MA5 27.41 下方"
       },
@@ -26593,7 +26593,7 @@
       "isUp": false,
       "per": "21.98",
       "roe": "41.9%",
-      "forward_per": "14.48",
+      "forward_per": "14.49",
       "pbr": "65.13",
       "distHigh": "-30.4%",
       "ytdChange": "0.00%",
@@ -28865,7 +28865,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-01T00:10:40.973647+00:00",
+  "generated_at": "2027-01-01T08:01:35.499556+00:00",
   "update_status": {
     "expected": 351,
     "success": 337,
